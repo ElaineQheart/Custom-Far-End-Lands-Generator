@@ -12,4 +12,4 @@ corrupt_biome_spacing: 500 # in the video this was set to 50. The higher this nu
 
 Showcase video:
 
-[![Showcase](https://img.youtube.com/vi/sjWy1_UVSzo/0.jpg)]([https://www.youtube.com/watch?v=_5tFXJQIzi4](https://youtu.be/sjWy1_UVSzo))
+[![Showcase](https://img.youtube.com/vi/sjWy1_UVSzo/0.jpg)](https://youtu.be/sjWy1_UVSzo)
