@@ -1,0 +1,4 @@
+name: FarEndLandsGenerator
+version: '1.0'
+main: me.elaineqheart.farEndLandsGenerator.FarEndLandsGenerator
+api-version: '1.21'
