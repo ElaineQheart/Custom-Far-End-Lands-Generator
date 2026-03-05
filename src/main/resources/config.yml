@@ -1,4 +1,4 @@
 set_to_false_to_regenerate_the_end_on_next_restart: false
 missing_chunks_at: 9000000
 corrupt_terrain_at: 9050000
-corrupt_biome_spacing: 50
+corrupt_biome_spacing: 500
