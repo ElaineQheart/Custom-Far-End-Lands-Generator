@@ -101,7 +101,9 @@ public class MyNoise {
         int topHeight = (int) (noise * 20);
         topHeight += 80 + 4;
         if (topHeight > chunkData.getMaxHeight()) topHeight = chunkData.getMaxHeight();
-        for (int y = 0; y < topHeight; y++) {
+        double bottomNoise = generator.noise(worldX, worldZ, 0.8, 0.6, true);
+        int bottomHeight = (int) ((bottomNoise+1) * 20);
+        for (int y = bottomHeight; y < topHeight; y++) {
             Material material1 = roughGenerator.noise(x,y,z,0,10,10) > 20 ? Material.END_STONE_BRICKS : Material.END_STONE;
             chunkData.setBlock(x, y, z, material1);
         }
